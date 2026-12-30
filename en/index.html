@@ -44,16 +44,16 @@
 <img src="../img/sahne-1500.webp" srcset="../img/sahne-1500.webp 1500w, ../img/sahne.webp 2400w" sizes="(max-width:899px) 230vw, 100vw" width="2400" height="1350" alt="A neighbourhood from the game: streets emerging from the clouds, houses with gardens, a park, a river and one empty plot in the middle" fetchpriority="high">
 <svg class="arsa" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><polygon points="62.89,62.02 74.34,73.11 62.89,84.2 51.43,73.11"/></svg>
 <img class="yeni" id="yeni" alt="" width="720" height="540" hidden>
-<span class="etiket" style="left:55.73%;top:54.71%" aria-hidden="true"><i></i>105,400</span>
-<span class="etiket" style="left:48.57%;top:61.65%" aria-hidden="true"><i></i>86,200</span>
-<span class="etiket" style="left:62.89%;top:47.78%" aria-hidden="true"><i></i>86,200</span>
-<span class="etiket genis" style="left:41.41%;top:68.58%" aria-hidden="true"><i></i>90,400</span>
-<span class="etiket genis" style="left:48.57%;top:47.78%" aria-hidden="true"><i></i>105,400</span>
-<span class="etiket genis" style="left:41.41%;top:54.71%" aria-hidden="true"><i></i>103,500</span>
-<span class="etiket" style="left:70.05%;top:40.85%" aria-hidden="true"><i></i>86,200</span>
-<span class="etiket" style="left:55.73%;top:40.85%" aria-hidden="true"><i></i>103,500</span>
-<span class="etiket genis" style="left:62.89%;top:33.92%" aria-hidden="true"><i></i>122,600</span>
-<span class="etiket genis" style="left:41.41%;top:40.85%" aria-hidden="true"><i></i>86,200</span>
+<span class="etiket" style="left:55.73%;top:54.71%" aria-hidden="true"><i></i>109,900</span>
+<span class="etiket" style="left:48.57%;top:61.65%" aria-hidden="true"><i></i>89,900</span>
+<span class="etiket" style="left:62.89%;top:47.78%" aria-hidden="true"><i></i>89,900</span>
+<span class="etiket genis" style="left:41.41%;top:68.58%" aria-hidden="true"><i></i>94,200</span>
+<span class="etiket genis" style="left:48.57%;top:47.78%" aria-hidden="true"><i></i>109,900</span>
+<span class="etiket genis" style="left:41.41%;top:54.71%" aria-hidden="true"><i></i>107,900</span>
+<span class="etiket" style="left:70.05%;top:40.85%" aria-hidden="true"><i></i>89,900</span>
+<span class="etiket" style="left:55.73%;top:40.85%" aria-hidden="true"><i></i>107,900</span>
+<span class="etiket genis" style="left:62.89%;top:33.92%" aria-hidden="true"><i></i>127,900</span>
+<span class="etiket genis" style="left:41.41%;top:40.85%" aria-hidden="true"><i></i>89,900</span>
 </div></div>
 <div class="secici">
 <h2 id="soru">What should go on the empty plot?</h2>
@@ -152,7 +152,7 @@
 <div class="olcer" id="olcer" aria-hidden="true"></div>
 <script>
 (function(){
-var D={"bos":[105400,86200,86200,90400,105400,103500,86200,103500,122600,86200],"okul":[121300,99200,96400,100600,115200,113100,92300,110800,122600,86200],"u13":[124400,101700,100300,104500,120200,118000,96600,116000,133400,93800],"hastane":[119100,97400,97400,101600,118200,116000,95700,114900,133600,94000],"cocukParki":[109800,89800,86200,90400,105400,103500,86200,103500,122600,86200],"fabrika":[93900,76800,79000,83200,98800,97000,82200,98700,122600,86200]},M={"okul":0.2342,"u13":0.2342,"hastane":0.2342,"cocukParki":0.2342,"fabrika":0.2342},C={"okul":0.6507,"u13":0.6681,"hastane":0.6681,"cocukParki":0.6681,"fabrika":0.6681},Y={"okul":"The school is open. Nearby homes gained up to 15%.","u13":"The mall is open. Nearby homes gained up to 18%.","hastane":"The hospital is open. Nearby homes gained up to 13%.","cocukParki":"The park is open. Only the homes next to it gained, by 4%.","fabrika":"The factory is running. Nearby homes lost up to 11%."},BEK="Pick a building and watch the house prices around it.";
+var D={"bos":[109900,89900,89900,94200,109900,107900,89900,107900,127900,89900],"okul":[126500,103500,100500,104800,120100,117900,96300,115600,127900,89900],"u13":[129700,106100,104600,108900,125300,123000,100800,121000,139200,97800],"hastane":[124200,101600,101600,105900,123200,121000,99800,119800,139400,98000],"cocukParki":[114500,93700,89900,94200,109900,107900,89900,107900,127900,89900],"fabrika":[97900,80100,82300,86600,103000,101100,85800,102900,127900,89900]},M={"okul":0.2342,"u13":0.2342,"hastane":0.2342,"cocukParki":0.2342,"fabrika":0.2342},C={"okul":0.6688,"u13":0.6688,"hastane":0.6688,"cocukParki":0.6688,"fabrika":0.6688},Y={"okul":"The school is open. Nearby homes gained up to 15%.","u13":"The mall is open. Nearby homes gained up to 18%.","hastane":"The hospital is open. Nearby homes gained up to 13%.","cocukParki":"The park is open. Only the homes next to it gained, by 4%.","fabrika":"The factory is running. Nearby homes lost up to 11%."},BEK="Pick a building and watch the house prices around it.";
 var sahne=document.getElementById('sahne'),yeni=document.getElementById('yeni'),son=document.getElementById('sonuc'),E=[].slice.call(sahne.querySelectorAll('.etiket')),B=[].slice.call(document.querySelectorAll('.secici button')),su=D.bos.slice(),no=0,az=matchMedia('(prefers-reduced-motion:reduce)').matches;
 function yaz(v){return v.toLocaleString('en-US')}
 function fiyat(k){var h=D[k],b=su.slice(),n=++no,t0=performance.now();
